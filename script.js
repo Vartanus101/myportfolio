@@ -4,15 +4,15 @@
    ========================================================== */
 const CONFIG = {
   githubUsername: "Vartanus101",
-  name: "",                 // e.g. "Alex Green"  (empty = GitHub name)
+  name: "",                 
   role: "Software Developer",
-  bio: "",                  // short line under your name (empty = GitHub bio)
+  bio: "",                  
   about:
     "I'm a developer who enjoys turning ideas into clean, useful software. I like learning new tools, building projects end to end, and writing code that is easy for the next person to read. Below you'll find what I've been growing lately.",
   skills: ["JavaScript", "Python", "HTML & CSS", "Git", "React", "Node.js", "SQL"],
-  email: "",                // e.g. "you@example.com"
-  linkedin: "",             // e.g. "https://linkedin.com/in/you"
-  cvFile: "cv/cv.pdf",      // put your CV here
+  email: "vartan.taha@gmail.com",                // e.g. "you@example.com"
+  linkedin: "",             
+  cvFile: "cv/tahasaadicv.pdf",      // put your CV here
   pinnedRepos: [],          // optional: repo names to show first, e.g. ["my-app", "cool-tool"]
   maxProjects: 9,
 };
